@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { initialProducts } from "./data/initialProducts";
-import Navbar from "./components/common/Navbar";
+import Sidebar from "./components/common/Sidebar";
 import ProductCard from "./components/products/ProductCard";
 import Cart from "./components/cart/Cart";
 
@@ -30,7 +30,7 @@ const App = () => {
   return (
     <div className="min-h-screen bg-gray-100 text-gray-900">
       <div className="mx-auto max-w-6xl p-4">
-        <Navbar cartCount={cartCount} />
+        <Sidebar cartCount={cartCount} />
 
         <main className="grid grid-cols-1 gap-6 md:grid-cols-3">
           <section className="rounded-lg border-gray-200 bg-white p-4 md:col-span-2">

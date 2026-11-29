@@ -1,11 +1,11 @@
-import Navbar from "./components/Navbar";
+import Sidebar from "./components/Sidebar";
 
 import AppRouting from "./router/AppRouting";
 
 const App = () => {
   return (
     <div>
-      <Navbar />
+      <Sidebar />
       <AppRouting />
     </div>
   );

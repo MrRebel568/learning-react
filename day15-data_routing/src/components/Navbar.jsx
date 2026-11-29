@@ -1,7 +1,7 @@
 import React from "react";
 import { NavLink } from "react-router";
 
-const Navbar = () => {
+const Sidebar = () => {
   return (
     <div className="flex justify-betweem gap-4 mb-4 text-blue-100">
       <NavLink to="/">Home</NavLink>
@@ -11,4 +11,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default Sidebar;

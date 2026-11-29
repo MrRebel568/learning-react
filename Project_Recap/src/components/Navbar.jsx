@@ -11,7 +11,7 @@ import {
 import { NavLink } from "react-router";
 import { Auth } from "../context/AuthContext";
 
-const Navbar = () => {
+const Sidebar = () => {
   let { setLoggedInUser } = useContext(Auth);
   let res = JSON.parse(localStorage.getItem("registered_user"));
   return (
@@ -144,4 +144,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default Sidebar;

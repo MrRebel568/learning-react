@@ -4,7 +4,7 @@ import { NavLink } from "react-router";
 import { MainContext } from "../context/MainContext";
 import { Auth } from "../context/AuthContext";
 
-const Navbar = () => {
+const Sidebar = () => {
     const {cartItem} = useContext(MainContext)
     const {setLoggedUser} = useContext(Auth)
   return (
@@ -91,4 +91,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default Sidebar;

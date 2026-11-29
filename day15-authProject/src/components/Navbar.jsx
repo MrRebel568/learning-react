@@ -2,7 +2,7 @@ import React from "react";
 import { ShoppingCart, Menu, User } from "lucide-react";
 import { NavLink } from "react-router";
 
-const Navbar = () => {
+const Sidebar = () => {
   return (
     <nav className="w-full bg-white shadow-sm border-b border-gray-100">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
@@ -84,4 +84,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default Sidebar;

@@ -1,6 +1,6 @@
 import React from "react";
 
-const Navbar = ({ setToggle }) => {
+const Sidebar = ({ setToggle }) => {
   return (
     <div className="p-4 rounded-xl flex bg-black text-white items-center justify-between">
       <img
@@ -24,4 +24,4 @@ const Navbar = ({ setToggle }) => {
   );
 };
 
-export default Navbar;
+export default Sidebar;

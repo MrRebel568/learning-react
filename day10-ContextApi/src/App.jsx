@@ -1,6 +1,6 @@
 import React, { useContext, useEffect, useState } from "react";
 import ProductCard from "./components/ProductCard";
-import Navbar from "./components/Navbar";
+import Sidebar from "./components/Sidebar";
 import Cart from "./components/Cart";
 import { MyShop } from "./context/MyWebsite";
 import From from "./components/Form";
@@ -295,7 +295,7 @@ const App = () => {
 
   return (
     <div className="h-screem p-4 flex flex-col gap-4">
-      <Navbar />
+      <Sidebar />
       {!isLoggedIn ? (
         <div className="flex justify-center items-center">
           <From />

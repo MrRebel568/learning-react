@@ -3,7 +3,7 @@ import React from "react";
 import axios from "axios";
 import { useContext, useEffect } from "react";
 import { MyStore } from "./context/MyStore";
-import Navbar from "./Components/Navbar";
+import Sidebar from "./Components/Sidebar";
 import ProductCards from "./Components/ProductCards";
 import CartScreen from "./pages/CartScreen";
 
@@ -25,7 +25,7 @@ const App = () => {
 
   return (
     <div>
-      <Navbar />
+      <Sidebar />
       {isCartOpen ? (
         <div>
           <CartScreen />

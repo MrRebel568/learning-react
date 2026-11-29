@@ -2,7 +2,7 @@ import React, { useContext } from "react";
 import { ShoppingBag, Home, ShoppingCart } from "lucide-react";
 import { MyStore } from "../context/MyStore";
 
-const Navbar = () => {
+const Sidebar = () => {
   let { setIsCartOpen } = useContext(MyStore);
 
   return (
@@ -40,4 +40,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default Sidebar;

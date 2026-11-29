@@ -1,5 +1,5 @@
 import React from "react";
-import Navbar from "./components/Navbar";
+import Sidebar from "./components/Sidebar";
 import Usercard from "./components/Usercard";
 import From from "./components/From";
 import { useState } from "react";
@@ -10,7 +10,7 @@ const App = () => {
 
   return (
     <div className="p-3 h-screen bg-gray-900 flex flex-col gap-4">
-      <Navbar setToggle={setToggle} />
+      <Sidebar setToggle={setToggle} />
 
       {toggle ? (
         <div className="flex gap-4">

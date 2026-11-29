@@ -3,7 +3,7 @@ import { ShoppingCart, Menu, User } from "lucide-react";
 import { NavLink } from "react-router";
 import { MainContext } from "../context/MainContext";
 
-const Navbar = () => {
+const Sidebar = () => {
     const {cartItem} = useContext(MainContext)
   return (
     <nav className="w-full bg-white shadow-sm border-b border-gray-100">
@@ -88,4 +88,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default Sidebar;
