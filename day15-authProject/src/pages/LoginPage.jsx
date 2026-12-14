@@ -1,5 +1,5 @@
-import React, { useContext } from "react";
-import { Mail, Lock, Eye, EyeOff } from "lucide-react";
+import { useContext } from "react";
+import { Mail, Lock } from "lucide-react";
 import { useNavigate } from "react-router";
 import { useForm } from "react-hook-form";
 import { Auth } from "../context/AuthContext";
